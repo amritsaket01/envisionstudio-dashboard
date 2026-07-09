@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-bg text-ink font-sans antialiased;
+  background-image:
+    radial-gradient(ellipse 900px 500px at 15% -10%, rgba(108, 92, 231, 0.12), transparent),
+    radial-gradient(ellipse 700px 500px at 100% 0%, rgba(76, 125, 240, 0.08), transparent);
+  background-attachment: fixed;
+}
+
+::selection {
+  background-color: rgba(108, 92, 231, 0.35);
+}
+
+/* Thin, quiet scrollbars that fit the dark surface */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #232838;
+  border-radius: 999px;
+  border: 2px solid #0b0e14;
+}
+
+:focus-visible {
+  outline: 2px solid #6c5ce7;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* --- Signature element: the EnvisionStudio hexagon, reused as a structural
+   motif (status dots, card corner marks, progress rings) rather than a logo. --- */
+.hex {
+  clip-path: polygon(25% 6%, 75% 6%, 100% 50%, 75% 94%, 25% 94%, 0% 50%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

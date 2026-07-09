@@ -1,0 +1,19 @@
+{
+  "name": "envisionstudio-dashboard-backend",
+  "version": "1.0.0",
+  "description": "Backend API for the EnvisionStudio Project Management Dashboard",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "dev": "node --no-warnings --watch src/server.js",
+    "seed": "node --no-warnings src/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
